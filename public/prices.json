@@ -1,31 +1,19 @@
 {
-  "updated": "2026-12-07T18:28:29.446Z",
+  "updated": "2026-12-08T18:22:22.345Z",
   "prices": {
-    "FR0013412020": 33.22,
-    "FR001400U5Q4": 6.2,
-    "FR0013412038": 40.62,
-    "LU0908500753": 324,
-    "LU1781541179": 693.81,
-    "FR0010315770": 58.47
+    "FR0013412020": 33.2,
+    "FR001400U5Q4": 6.19,
+    "FR0013412038": 40.54,
+    "LU0908500753": 323.7,
+    "LU1781541179": 692.67,
+    "FR0010315770": 58.41
   },
   "catalog": {
     "DCAM.PA": {
       "nom": "Amundi PEA Monde (MSCI World)",
       "categorie": "Monde · PEA",
       "isin": "FR001400U5Q4",
-      "prix": 6.2,
-      "perf": {
-        "m1": 0,
-        "m3": -0.7,
-        "m6": 0.7,
-        "y1": 13.7
-      }
-    },
-    "CW8.PA": {
-      "nom": "Amundi MSCI World",
-      "categorie": "Monde",
-      "isin": "LU1781541179",
-      "prix": 693.81,
+      "prix": 6.19,
       "perf": {
         "m1": 0,
         "m3": -0.8,
@@ -33,86 +21,98 @@
         "y1": 13.5
       }
     },
+    "CW8.PA": {
+      "nom": "Amundi MSCI World",
+      "categorie": "Monde",
+      "isin": "LU1781541179",
+      "prix": 692.67,
+      "perf": {
+        "m1": 0,
+        "m3": -0.9,
+        "m6": 0.5,
+        "y1": 13.3
+      }
+    },
     "EUNL.DE": {
       "nom": "iShares Core MSCI World",
       "categorie": "Monde",
       "isin": "IE00B4L5Y983",
-      "prix": 127.75,
+      "prix": 127.59,
       "perf": {
         "m1": 0,
-        "m3": -0.7,
-        "m6": 0.8,
-        "y1": 13.8
+        "m3": -0.9,
+        "m6": 0.7,
+        "y1": 13.6
       }
     },
     "WPEA.PA": {
       "nom": "iShares MSCI World Swap PEA",
       "categorie": "Monde · PEA",
-      "prix": 7,
+      "prix": 6.99,
       "perf": {
         "m1": 0,
-        "m3": -0.7,
-        "m6": 0.8,
-        "y1": 13.8
+        "m3": -0.9,
+        "m6": 0.6,
+        "y1": 13.6
       }
     },
     "PSP5.PA": {
       "nom": "Amundi PEA S&P 500",
       "categorie": "USA · PEA",
       "isin": "FR0010315770",
-      "prix": 58.47,
+      "prix": 58.41,
       "perf": {
         "m1": 0,
-        "m3": -1.5,
-        "m6": 0.7,
-        "y1": 14.5
+        "m3": -1.6,
+        "m6": 0.6,
+        "y1": 14.4
       }
     },
     "ESE.PA": {
       "nom": "BNP Paribas Easy S&P 500",
       "categorie": "USA",
-      "prix": 33.71,
+      "prix": 33.67,
       "perf": {
         "m1": 0,
-        "m3": -1.5,
-        "m6": 0.7,
-        "y1": 14.5
+        "m3": -1.6,
+        "m6": 0.6,
+        "y1": 14.4
       }
     },
     "PCEU.PA": {
       "nom": "Amundi PEA MSCI Europe",
       "categorie": "Europe · PEA",
       "isin": "FR0013412038",
-      "prix": 40.62,
+      "prix": 40.54,
       "perf": {
         "m1": 0,
-        "m3": 1.8,
-        "m6": 1.3,
-        "y1": 10.1
+        "m3": 1.6,
+        "m6": 1.1,
+        "y1": 9.9
       }
     },
     "MEUD.PA": {
       "nom": "Amundi Core Stoxx Europe 600",
       "categorie": "Europe",
       "isin": "LU0908500753",
-      "prix": 324,
+      "prix": 323.7,
       "perf": {
         "m1": 0,
-        "m3": 1.6,
-        "m6": 1.1,
-        "y1": 10
+        "m3": 1.5,
+        "m6": 1,
+        "y1": 9.9
       }
     },
     "PAEEM.PA": {
       "nom": "Amundi PEA Emergent (MSCI EM)",
       "categorie": "Émergents · PEA",
       "isin": "FR0013412020",
-      "prix": 33.22,
+      "prix": 33.2,
       "perf": {
         "m1": 0,
         "m3": -2.7,
         "m6": -7.1,
-        "y1": 9.1
+        "y1": 9
       }
     },
     "AEEM.PA": {
@@ -122,53 +122,53 @@
       "perf": {
         "m1": 0,
         "m3": -2.8,
-        "m6": -7.4,
-        "y1": 7.6
+        "m6": -7.3,
+        "y1": 7.7
       }
     },
     "EQQQ.DE": {
       "nom": "Invesco Nasdaq-100",
       "categorie": "Tech USA",
-      "prix": 594.2,
+      "prix": 596.2,
       "perf": {
         "m1": 0,
-        "m3": -2.1,
-        "m6": -3.8,
-        "y1": 12.3
+        "m3": -1.8,
+        "m6": -3.5,
+        "y1": 12.7
       }
     },
     "CAC.PA": {
       "nom": "Amundi CAC 40",
       "categorie": "France",
-      "prix": 84.83,
+      "prix": 82.09,
       "perf": {
         "m1": 0,
-        "m3": 2.4,
-        "m6": 0.8,
-        "y1": 6
+        "m3": -0.9,
+        "m6": -2.4,
+        "y1": 2.5
       }
     },
     "SPYW.DE": {
       "nom": "SPDR S&P Euro Dividend Aristocrats",
       "categorie": "Dividendes · Europe",
       "isin": "IE00B5M1WJ87",
-      "prix": 31.75,
+      "prix": 31.7,
       "perf": {
         "m1": 0,
-        "m3": 2,
-        "m6": 1.6,
-        "y1": 15.3
+        "m3": 1.8,
+        "m6": 1.4,
+        "y1": 15.1
       }
     },
     "WLD.PA": {
       "nom": "Amundi MSCI World Swap II",
       "categorie": "Monde",
-      "prix": 430.33,
+      "prix": 425.36,
       "perf": {
         "m1": 0,
-        "m3": -0.7,
-        "m6": 0.8,
-        "y1": 13.8
+        "m3": -1.9,
+        "m6": -0.4,
+        "y1": 12.5
       }
     }
   }
